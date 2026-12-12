@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "Plan and operate a rail network in a growing valley",
-  "author": "Ivan Beneda",
+  "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=meadowline",
+  "repository": "github:Ivan-Beneda/meadowline",
   "type": "module",
   "engines": {
     "node": ">=24"
