@@ -1,0 +1,293 @@
+:root {
+  color-scheme: light;
+  --bg: #fff5da;
+  --ink: #1d4437;
+  --panel: #fff9e9;
+  --muted: #526353;
+  --border: #c4c6a9;
+  --accent: #ffcb5b;
+}
+body {
+  max-width: 1220px;
+  margin: auto;
+  background: var(--bg);
+}
+header,
+.transport,
+.purchase,
+details {
+  padding: 14px 22px;
+}
+header {
+  background: #214d3d;
+  color: #fff4d8;
+}
+header h1 {
+  font-size: clamp(23px, 3vw, 37px);
+  letter-spacing: -0.04em;
+  font-family: Georgia, serif;
+}
+button,
+select {
+  border-radius: 8px;
+  min-height: 38px;
+  box-shadow: 0 2px 0 #b8b596;
+  font-size: 15px;
+}
+header button,
+header select {
+  background: #38614c;
+  border-color: #75927b;
+  box-shadow: none;
+}
+header option {
+  background: #28533f;
+}
+button.primary,
+#build {
+  box-shadow: 0 3px 0 #c78928;
+}
+.numbers {
+  display: flex;
+  padding: 14px 10px 12px;
+}
+.numbers div {
+  flex: 1;
+  text-align: center;
+  border-right: 1px solid #d5cca8;
+}
+.numbers div:last-child {
+  border: 0;
+}
+.numbers strong,
+.numbers small {
+  display: block;
+}
+.numbers strong {
+  font-size: clamp(18px, 2.1vw, 28px);
+  font-weight: 780;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.numbers small {
+  font-size: 14px;
+}
+#budget {
+  color: #98510f;
+}
+.landscape {
+  position: relative;
+  background: #b2d489;
+}
+canvas {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#done {
+  position: absolute;
+  inset: 0;
+  background: #163e306b;
+  display: grid;
+  place-items: center;
+}
+#done > div {
+  background: #fff8df;
+  border: 3px solid #fff9e6;
+  box-shadow: 0 6px 0 #3652437d;
+  border-radius: 20px;
+  text-align: center;
+  padding: 24px;
+}
+#done h2 {
+  font:
+    700 clamp(24px, 3.8vw, 40px) Georgia,
+    serif;
+}
+#summary {
+  font-size: 18px;
+  font-weight: 650;
+  margin: 10px 0;
+}
+#done .row {
+  justify-content: center;
+  margin-top: 16px;
+}
+.transport {
+  background: #e8e8c8;
+  border-bottom: 1px solid #c8c9aa;
+}
+#go {
+  min-width: 132px;
+}
+#rate {
+  font-weight: 850;
+  min-width: 56px;
+}
+#build {
+  background: #245740;
+  border-color: #23583c;
+  color: #fffbeb;
+  box-shadow: 0 3px 0 #132c23;
+}
+#route {
+  flex: 1;
+  max-width: 340px;
+}
+#detail {
+  color: var(--muted);
+  font-size: 14px;
+  margin-left: 10px;
+}
+#flag {
+  padding: 0 22px 14px;
+  min-height: 34px;
+  font-size: 15px;
+}
+.danger {
+  font-weight: 700;
+  color: #9e2f1e;
+}
+details {
+  border-top: 1px solid #c8c9aa;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+details p {
+  font-size: 0.95rem;
+  max-width: 760px;
+  margin: 12px 0;
+}
+@media (max-width: 670px) {
+  header,
+  .transport,
+  .purchase,
+  details {
+    padding: 10px 12px;
+  }
+  header {
+    gap: 6px !important;
+  }
+  header svg {
+    width: 24px;
+  }
+  header h1 {
+    font-size: 20px;
+  }
+  header select {
+    width: 35%;
+    font-size: 12px;
+    min-width: 92px;
+    min-height: 34px;
+  }
+  button,
+  select {
+    font-size: 13px;
+    padding: 7px 8px;
+    min-height: 34px;
+  }
+  #audio {
+    font-size: 11px;
+    padding: 6px 7px;
+  }
+  .numbers {
+    padding: 10px 0;
+  }
+  .numbers small {
+    font-size: 11px;
+  }
+  .numbers strong {
+    font-size: 16px;
+  }
+  #go {
+    min-width: 76px;
+  }
+  #rate {
+    min-width: 42px;
+  }
+  .transport {
+    gap: 6px;
+  }
+  .transport button {
+    font-size: 12px;
+    padding: 7px;
+    flex: auto;
+  }
+  #suggest {
+    margin-left: 0;
+  }
+  #detail {
+    flex-basis: 100%;
+    margin: 5px 0 0;
+    font-size: 13px;
+  }
+  #flag {
+    padding: 0 12px 12px;
+    font-size: 14px;
+  }
+  #route {
+    min-width: 125px;
+  }
+  #done > div {
+    padding: 13px;
+    border-radius: 13px;
+    max-width: 94%;
+  }
+  #done h2 {
+    font-size: 20px;
+  }
+  #summary {
+    font-size: 15px;
+    margin: 6px 0;
+  }
+  #done small {
+    font-size: 12px;
+  }
+  #done .row {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 410px) {
+  .transport {
+    display: grid;
+    grid-template-columns: 1.5fr 0.65fr 1fr;
+  }
+  .transport button:nth-last-child(2) {
+    grid-column: span 2;
+  }
+  #go {
+    min-width: 0;
+  }
+  header svg {
+    display: none;
+  }
+  .purchase {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  #detail {
+    grid-column: span 2;
+  }
+  #route {
+    width: 100%;
+  }
+}
+
+@media (max-width: 485px) {
+  header svg {
+    display: none;
+  }
+  header select {
+    width: auto;
+    max-width: 43%;
+    flex: 1;
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+  header h1 {
+    font-size: clamp(17px, 5.4vw, 23px);
+  }
+}
